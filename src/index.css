@@ -139,5 +139,5 @@ section, header, footer, aside { min-width: 0; }
 
 /* Respect safe areas and prevent fixed panels from clipping on mobile browsers */
 @supports (height: 100dvh) {
-  .cart-drawer { height: 100dvh; }
+  .cart-drawer { height: 80dvh; }
 }
